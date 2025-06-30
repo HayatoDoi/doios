@@ -1,0 +1,12 @@
+#!/bin/bash
+
+TOOLCHAIN_DOR="tools/aarch64-none-elf"
+
+if [ ! -d ${TOOLCHAIN_DOR} ]; then
+    FILE=arm-gnu-toolchain-14.2.rel1-x86_64-aarch64-none-elf
+    TAR_GZ=${FILE}.tar.gz
+    wget https://developer.arm.com/-/media/Files/downloads/gnu/14.2.rel1/binrel/${TAR_GZ}
+    xz -dc ${TAR_GZ} | tar xfv -
+    mv ${FILE} ${TOOLCHAIN_DOR}
+    rm -rf ${TAR_GZ}
+fi
