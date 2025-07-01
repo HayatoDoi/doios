@@ -1,5 +1,2 @@
 /tools/aarch64-none-elf
-
-*.o
-*.elf
-*.bin
+/build

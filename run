@@ -1,6 +1,6 @@
 #!/bin/bash
 
-IMAGE_PATH="doios.bin"
+IMAGE_PATH="build/doios.bin"
 
 qemu-system-aarch64 \
 -machine virt \

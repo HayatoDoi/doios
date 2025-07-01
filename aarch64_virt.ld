@@ -2,7 +2,7 @@ ENTRY(_Reset)
 SECTIONS
 {
 	. = 0x40000000;
-	.startup . : { boot/startup.o(.text) }
+	.startup . : { boot/libboot.a(.text) }
 	.text : { *(.text) }
 	.data : { *(.data) }
 	.bss : { *(.bss COMMON) }
